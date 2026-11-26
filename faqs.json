@@ -1,0 +1,165 @@
+{
+  "topic": "ShopEase Online Store",
+  "faqs": [
+    {
+      "question": "How do I create an account?",
+      "answer": "Click 'Sign Up' at the top right, enter your name, email and a password, then confirm the link sent to your email.",
+      "tags": "sign up register new account"
+    },
+    {
+      "question": "I forgot my password, how can I reset it?",
+      "answer": "Go to the login page, click 'Forgot Password', enter your email and follow the reset link we send you.",
+      "tags": "reset password login problem cannot log in"
+    },
+    {
+      "question": "How can I track or check my order status?",
+      "answer": "Open 'My Orders' in your account and click 'Track'. You will also get a tracking link by email and SMS once the order ships.",
+      "tags": "order status track order my order check order details where is my package parcel shipment tracking number view order"
+    },
+    {
+      "question": "How long does delivery take?",
+      "answer": "Standard delivery takes 3 to 5 business days. Express delivery takes 1 to 2 business days in major cities.",
+      "tags": "how long arrive shipping time when will it arrive"
+    },
+    {
+      "question": "What are the shipping charges?",
+      "answer": "Shipping is free on orders above $50. Below that, standard shipping costs $4.99 and express costs $9.99.",
+      "tags": "delivery fee cost free shipping"
+    },
+    {
+      "question": "Do you ship internationally?",
+      "answer": "Yes, we ship to over 40 countries. International delivery takes 7 to 14 business days and charges are shown at checkout.",
+      "tags": "abroad overseas other country canada uk"
+    },
+    {
+      "question": "What payment methods do you accept?",
+      "answer": "We accept Visa, Mastercard, American Express, PayPal, Apple Pay, Google Pay and cash on delivery in selected areas.",
+      "tags": "pay paypal card credit debit apple google"
+    },
+    {
+      "question": "Is cash on delivery available?",
+      "answer": "Cash on delivery is available for orders under $300 in supported cities. You will see the option at checkout if it applies.",
+      "tags": "cod pay at door"
+    },
+    {
+      "question": "Is it safe to use my card on ShopEase?",
+      "answer": "Yes. All payments are encrypted with SSL and processed by PCI DSS compliant gateways. We never store your full card number.",
+      "tags": "secure security card details fraud"
+    },
+    {
+      "question": "What is your return policy?",
+      "answer": "You can return most items within 30 days of delivery if they are unused and in original packaging.",
+      "tags": "return rules days"
+    },
+    {
+      "question": "How do I return an item?",
+      "answer": "Go to 'My Orders', select the item, click 'Return' and choose a reason. We will arrange a free pickup or give you a drop off label.",
+      "tags": "send back product"
+    },
+    {
+      "question": "When will I get my refund?",
+      "answer": "Refunds are processed within 5 to 7 business days after we receive the returned item, back to your original payment method.",
+      "tags": "money back reimburse refund status"
+    },
+    {
+      "question": "Can I exchange a product for a different size or color?",
+      "answer": "Yes. Choose 'Exchange' instead of 'Return' in 'My Orders' and pick the new size or color, subject to stock.",
+      "tags": "swap size colour color"
+    },
+    {
+      "question": "Can I cancel my order?",
+      "answer": "You can cancel any order before it ships from 'My Orders'. Once shipped, you can refuse delivery or request a return.",
+      "tags": "cancel cancellation stop order void terminate"
+    },
+    {
+      "question": "Can I change my delivery address after ordering?",
+      "answer": "You can edit the address from 'My Orders' until the order is packed. After that, contact support and we will try to help.",
+      "tags": "change shipping address wrong address"
+    },
+    {
+      "question": "My order arrived damaged, what should I do?",
+      "answer": "Sorry about that. Report it within 48 hours from 'My Orders' with a photo and we will send a replacement or full refund.",
+      "tags": "broken defective cracked"
+    },
+    {
+      "question": "I received the wrong item.",
+      "answer": "Please report it from 'My Orders' within 7 days. We will pick up the wrong item and ship the correct one for free.",
+      "tags": "incorrect product different item"
+    },
+    {
+      "question": "Do you have a mobile app?",
+      "answer": "Yes, the ShopEase app is available free on the Google Play Store and the Apple App Store.",
+      "tags": "android iphone ios application download"
+    },
+    {
+      "question": "How do I apply a discount code or coupon?",
+      "answer": "Enter your coupon in the 'Promo Code' box on the checkout page and click 'Apply'. Only one code can be used per order.",
+      "tags": "promo coupon voucher code"
+    },
+    {
+      "question": "Why is my coupon code not working?",
+      "answer": "Check the expiry date, minimum order value and eligible products. Codes are case sensitive and one per order.",
+      "tags": "invalid coupon expired code"
+    },
+    {
+      "question": "Do you have a loyalty or rewards program?",
+      "answer": "Yes, ShopEase Rewards gives you 1 point per $1 spent. 100 points equal $5 off your next order.",
+      "tags": "points rewards membership"
+    },
+    {
+      "question": "How can I contact customer support?",
+      "answer": "You can reach us by live chat 24/7, email at support@shopease.com, or phone at 1-800-555-0199 from 9am to 9pm.",
+      "tags": "phone email talk to human agent help support"
+    },
+    {
+      "question": "What are your customer service hours?",
+      "answer": "Live chat is 24/7. Phone support is available every day from 9am to 9pm.",
+      "tags": "timing open time"
+    },
+    {
+      "question": "Do products come with a warranty?",
+      "answer": "Electronics and appliances carry the manufacturer warranty, usually 1 year. Details are on each product page.",
+      "tags": "guarantee repair"
+    },
+    {
+      "question": "How do I know if an item is in stock?",
+      "answer": "The product page shows stock status. If it is out of stock, click 'Notify Me' and we will email you when it is back.",
+      "tags": "available availability out of stock restock"
+    },
+    {
+      "question": "Can I buy a gift card?",
+      "answer": "Yes, digital gift cards from $10 to $500 are available on the Gift Cards page and are delivered by email instantly.",
+      "tags": "voucher present card"
+    },
+    {
+      "question": "Can I add gift wrapping to my order?",
+      "answer": "Yes, select 'Add gift wrap' at checkout for $2.99 and include a free personalised message.",
+      "tags": "wrap present"
+    },
+    {
+      "question": "How do I delete my account?",
+      "answer": "Go to Account Settings, then Privacy, and click 'Delete Account'. This removes your data permanently after 14 days.",
+      "tags": "close account remove data"
+    },
+    {
+      "question": "How do I unsubscribe from promotional emails?",
+      "answer": "Click 'Unsubscribe' at the bottom of any email, or turn off marketing emails under Account Settings, Notifications.",
+      "tags": "stop emails newsletter spam"
+    },
+    {
+      "question": "Do you offer bulk or wholesale orders?",
+      "answer": "Yes, for orders of 50 units or more email business@shopease.com for special pricing.",
+      "tags": "wholesale business large quantity"
+    },
+    {
+      "question": "How do I write a product review?",
+      "answer": "Open 'My Orders', choose a delivered item and click 'Write a Review'. You can add a star rating, text and photos.",
+      "tags": "rating feedback"
+    },
+    {
+      "question": "Do you price match?",
+      "answer": "We match prices from major authorised retailers within 7 days of purchase. Contact support with a link to the lower price.",
+      "tags": "cheaper lower price"
+    }
+  ]
+}
